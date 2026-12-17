@@ -46,8 +46,6 @@ This dashboard works with the nuance. Set your budget and project parameters to 
 ![California detail](screenshots/detail-california.png)
 ![New York detail](screenshots/detail-new-york.png)
 
-*Additional captures for Georgia, New Mexico, Louisiana, and Texas.*
-
 ---
 
 ## Data Model
